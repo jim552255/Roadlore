@@ -1,0 +1,24 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "bun install && bun run build",
+  "framework": "vite",
+  "functions": {
+    "api/narrate.ts": {
+      "maxDuration": 60
+    },
+    "api/speak.ts": {
+      "maxDuration": 60
+    }
+  },
+  "outputDirectory": "dist",
+  "rewrites": [
+    {
+      "destination": "/api/$1",
+      "source": "/api/(.*)"
+    },
+    {
+      "destination": "/index.html",
+      "source": "/((?!api/).*)"
+    }
+  ]
+}
