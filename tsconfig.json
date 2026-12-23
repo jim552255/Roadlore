@@ -1,2 +1,2 @@
-{ "compilerOptions": { "types": ["types": ["vite/client",
+{ "compilerOptions": { "types": ["vite/client",
   "@types/google.maps"]}}
